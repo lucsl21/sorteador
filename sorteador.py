@@ -116,8 +116,8 @@ botao = "clamp(1.5rem, 3vw, 3.5rem)"
 st.markdown(f"""
 <style>
     .block-container {{ padding-top: 4rem; padding-bottom: 2rem; }}
-    .main-header {{
-        text-align: center; color: #2F3286; font-size: {titulo} !important;
+    h1.main-header {{
+        text-align: center; color: #2F3286 !important; font-size: {titulo} !important;
         font-weight: 800; line-height: 1.05; margin: .5rem 0 1.5rem;
         overflow-wrap: anywhere;
     }}
@@ -186,8 +186,8 @@ st.image(
     else "https://pharmic.com.br/Themes/FormulaCertaTheme/Content/images/logo.webp",
     width=280,
 )
-st.markdown('<p class="event-label">SORTEIO DE BRINDES</p>'
-            '<h1 class="main-header">ENCONTRO PHARMIC  JORNADA INTEGRATIVA 2026</h1>', unsafe_allow_html=True)
+st.html('<p class="event-label">SORTEIO DE BRINDES</p>'
+        '<h1 class="main-header">ENCONTRO PHARMIC  JORNADA INTEGRATIVA 2026</h1>')
 
 if not st.session_state.participantes:
     st.info("Carregue a lista de participantes na barra lateral para começar.")
