@@ -169,10 +169,10 @@ st.markdown(f"""
         border-top: 1px solid #b8bfd0; }}
     .sponsors h2 {{ font-size: clamp(1.3rem, 2vw, 2rem); }}
     .sponsor-grid {{ display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }}
-    .sponsor-card {{ flex: 0 1 290px; max-width: 100%; margin: 0;
-        padding: 1rem; background: white; color: #1f2937; border-radius: 14px;
+    .sponsor-card {{ flex: 0 1 400px; max-width: 100%; margin: 0;
+        padding: .75rem; background: white; color: #1f2937; border-radius: 14px;
         border: 1px solid #e2e5ee; box-sizing: border-box; }}
-    .sponsor-card img {{ width: 100%; height: 140px; object-fit: contain; }}
+    .sponsor-card img {{ width: 100%; height: 220px; object-fit: contain; }}
     @keyframes fadeIn {{ from {{ opacity: 0; transform: scale(.96); }} to {{ opacity: 1; transform: scale(1); }} }}
     @media (prefers-reduced-motion: reduce) {{
         .winner-animation, .roulette-wheel {{ animation: none; }}
